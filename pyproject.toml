@@ -1,7 +1,7 @@
 [project]
 name = "qwed-infra"
 version = "0.4.0"
-description = "Deterministic Verification for Infrastructure as Code (IaC) using Z3 and Graph Theory."
+description = "Deterministic checks for infrastructure as code before deployment: AWS IAM policies, network reachability and cost estimates, with Z3 and NetworkX."
 authors = [
     {name = "QWED Team", email = "rahul@qwedai.tech"},
 ]
